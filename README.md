@@ -9,7 +9,6 @@ I'm a third year Computer Science student at Tecnológico Nacional de México.
 💡  I love to know anything about everything
 📖  I'm always learning something new
 ```
-<picture> <img align="right" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExODFvcWQ2YmhpMzRpcGt2ZHpkcnpvZDkyM3ViOTUxa3dlcWdjMWMxaiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/28AEi3TIvtSP6/giphy.gif" width = 400px></picture>
  <p align="left">
   <img src="https://img.shields.io/badge/Focus-Backend%20Development-dodgerblue" />
   <img src="https://img.shields.io/badge/Languages-English-dodgerblue" />
