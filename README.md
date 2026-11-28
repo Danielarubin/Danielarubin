@@ -42,6 +42,24 @@ I'm a third year Computer Science student at Tecnológico Nacional de México, a
 ### ⚙️ Tools
 <img src="https://img.shields.io/badge/Visual%20Studio-5C2D91.svg?style=for-the-badge&logo=visual-studio&logoColor=white">
 
+### 📊 GitHub Stats
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=TU_USUARIO&theme=transparent&hide_border=true&ring=1E90FF&fire=1E90FF&currStreakLabel=1E90FF" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=TU_USUARIO&bg_color=00000000&color=1E90FF&title_color=1E90FF&line=1E90FF&point=F24E1E&area=true&area_color=1E90FF&hide_border=true" alt="Contribution graph" width="100%" />
+</p>
+
+### 🐍 My commits, eaten by a snake
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TU_USUARIO/TU_USUARIO/output/github-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/TU_USUARIO/TU_USUARIO/output/github-snake.svg" alt="Snake eating my contributions" />
+  </picture>
+</p>
+<p align="center"><sub>🔁 Generated daily by my own GitHub Actions workflow</sub></p>
+
 SOCIAL MEDIA! 🌸 <hr>
 <a href="https://mx.linkedin.com/in/daniela-navarrete-rubín-b7b548246" target="_blank"> <img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"> </a>
 <a href="https://www.instagram.com/daanielarubin" target="_blank"> <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white"> </a>
