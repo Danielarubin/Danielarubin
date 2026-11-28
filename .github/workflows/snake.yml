@@ -19,7 +19,7 @@ jobs:
       - name: Generate snake SVGs from contributions
         uses: Platane/snk@v3
         with:
-          github_user_name: ${{ github.danielarubin }}
+          github_user_name: Danielarubin
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
