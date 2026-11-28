@@ -44,18 +44,18 @@ I'm a third year Computer Science student at Tecnológico Nacional de México, a
 
 ### 📊 GitHub Stats
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=TU_USUARIO&theme=transparent&hide_border=true&ring=1E90FF&fire=1E90FF&currStreakLabel=1E90FF" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=Danielarubin&theme=transparent&hide_border=true&ring=1E90FF&fire=1E90FF&currStreakLabel=1E90FF" alt="GitHub streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=TU_USUARIO&bg_color=00000000&color=1E90FF&title_color=1E90FF&line=1E90FF&point=F24E1E&area=true&area_color=1E90FF&hide_border=true" alt="Contribution graph" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Danielarubin&bg_color=00000000&color=1E90FF&title_color=1E90FF&line=1E90FF&point=F24E1E&area=true&area_color=1E90FF&hide_border=true" alt="Contribution graph" width="100%" />
 </p>
 
 ### 🐍 My commits, eaten by a snake
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TU_USUARIO/TU_USUARIO/output/github-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/TU_USUARIO/TU_USUARIO/output/github-snake.svg" alt="Snake eating my contributions" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Danielarubin/Danielarubin/output/github-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/Danielarubin/Danielarubin/output/github-snake.svg" alt="Snake eating my contributions" />
   </picture>
 </p>
 <p align="center"><sub>🔁 Generated daily by my own GitHub Actions workflow</sub></p>
