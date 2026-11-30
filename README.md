@@ -7,8 +7,6 @@ I'm a third year Computer Science student at Tecnológico Nacional de México, a
 -------------------------
 👩🏻‍💻  My name is Daniela Navarrete Rubín, I'm 22 and I'm from México city
 🎨  I design and build interfaces that feel good to use
-🧩  Fullstack at heart: from the Figma file to the database
-🐳  Lately containerizing everything with Docker
 🚀  Passionate about DevOps and CI/CD pipelines
 💡  I love to know anything about everything
 📖  I'm always learning something new
